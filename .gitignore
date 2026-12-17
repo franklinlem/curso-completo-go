@@ -1,0 +1,11 @@
+# Binários e artefatos do Go
+*.exe
+*.test
+*.out
+/api
+tarefas-api
+
+# Editores e sistema
+.idea/
+.vscode/
+.DS_Store
