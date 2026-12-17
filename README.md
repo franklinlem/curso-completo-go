@@ -49,8 +49,8 @@ O episódio 17 traz ainda o projeto final completo e executável (API REST com C
 | # | Episódio | Vídeo | Código |
 |---|----------|-------|--------|
 | 15 | Testes, benchmarks e fuzzing | [assistir](https://www.youtube.com/watch?v=Flb-47SnfBQ) | [episodio-15](episodio-15/) |
-| 16 | net/http, JSON e API REST | em breve | [episodio-16](episodio-16/) |
-| 17 | Projeto final: API REST completa com Chi | em breve | [episodio-17-projeto-final](episodio-17-projeto-final/) |
+| 16 | net/http, JSON e API REST | [assistir](https://www.youtube.com/watch?v=8dcPnzHrs98) | [episodio-16](episodio-16/) |
+| 17 | Projeto final: API REST completa com Chi | [assistir](https://www.youtube.com/watch?v=muxIyQ35Huk) | [episodio-17-projeto-final](episodio-17-projeto-final/) |
 
 ## Como rodar o projeto final
 
